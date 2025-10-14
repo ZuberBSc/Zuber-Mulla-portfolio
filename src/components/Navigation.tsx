@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Shield } from "lucide-react";
+import { Shield, Github, Linkedin } from "lucide-react";
 
 const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -35,27 +35,27 @@ const Navigation = () => {
           <div className="hidden md:flex items-center gap-8">
             <button
               onClick={() => scrollToSection("about")}
-              className="text-muted-foreground hover:text-primary transition-colors duration-200"
+              className="text-muted-foreground hover:text-primary transition-colors duration-200 font-medium"
             >
               About
             </button>
             <button
               onClick={() => scrollToSection("projects")}
-              className="text-muted-foreground hover:text-primary transition-colors duration-200"
+              className="text-muted-foreground hover:text-primary transition-colors duration-200 font-medium"
             >
               Projects
             </button>
             <button
-              onClick={() => scrollToSection("certifications")}
-              className="text-muted-foreground hover:text-primary transition-colors duration-200"
+              onClick={() => scrollToSection("tech-stack")}
+              className="text-muted-foreground hover:text-primary transition-colors duration-200 font-medium"
             >
-              Certifications
+              Tech Stack
             </button>
             <button
-              onClick={() => scrollToSection("blog")}
-              className="text-muted-foreground hover:text-primary transition-colors duration-200"
+              onClick={() => scrollToSection("certifications")}
+              className="text-muted-foreground hover:text-primary transition-colors duration-200 font-medium"
             >
-              Blog
+              Certifications
             </button>
             <button
               onClick={() => scrollToSection("contact")}
@@ -63,6 +63,25 @@ const Navigation = () => {
             >
               Contact
             </button>
+
+            <div className="flex items-center gap-4 ml-4 border-l border-border pl-4">
+              <a
+                href="https://github.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-muted-foreground hover:text-primary transition-colors duration-200"
+              >
+                <Github className="h-5 w-5" />
+              </a>
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-muted-foreground hover:text-primary transition-colors duration-200"
+              >
+                <Linkedin className="h-5 w-5" />
+              </a>
+            </div>
           </div>
         </div>
       </div>

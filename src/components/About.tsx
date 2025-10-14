@@ -1,22 +1,10 @@
-import { GraduationCap, Lightbulb, Rocket } from "lucide-react";
+import { Shield, Target, Zap, Quote } from "lucide-react";
 
 const About = () => {
-  const highlights = [
-    {
-      icon: GraduationCap,
-      title: "Academic Background",
-      description: "Computer Science degree with specialization in Cyber Security",
-    },
-    {
-      icon: Lightbulb,
-      title: "Continuous Learning",
-      description: "Passionate about technology, innovation, and staying ahead of emerging threats",
-    },
-    {
-      icon: Rocket,
-      title: "Technical Focus",
-      description: "AI-driven security solutions, cloud infrastructure, and intelligent automation",
-    },
+  const philosophies = [
+    { icon: Shield, text: "Build securely" },
+    { icon: Target, text: "Learn continuously" },
+    { icon: Zap, text: "Automate intelligently" },
   ];
 
   return (
@@ -26,34 +14,42 @@ const About = () => {
           <div className="text-center mb-16 animate-fade-in">
             <h2 className="font-heading text-4xl md:text-5xl font-bold mb-6">About Me</h2>
             <div className="w-20 h-1 bg-gradient-accent mx-auto mb-8" />
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-              As a Computer Science graduate specializing in Cybersecurity, I combine technical expertise with creative problem-solving to build secure, scalable solutions. My passion lies at the intersection of security, cloud computing, and artificial intelligence.
-            </p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8">
-            {highlights.map((item, index) => (
-              <div
-                key={index}
-                className="p-6 bg-background rounded-xl border border-border hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/10 animate-fade-in"
-                style={{ animationDelay: `${index * 0.1}s` }}
-              >
-                <div className="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
-                  <item.icon className="h-7 w-7 text-primary" />
+          <div className="space-y-8 animate-slide-up">
+            <p className="text-lg text-muted-foreground leading-relaxed text-center max-w-3xl mx-auto">
+              Computer Science graduate specializing in <span className="text-primary font-semibold">Cybersecurity</span> and <span className="text-primary font-semibold">Cloud</span>, passionate about <span className="text-primary font-semibold">AI-driven automation</span> and digital security. I combine technical expertise with creative problem-solving to build secure, scalable solutions at the intersection of security, cloud computing, and artificial intelligence.
+            </p>
+
+            <div className="grid md:grid-cols-3 gap-6 pt-8">
+              {philosophies.map((item, index) => (
+                <div
+                  key={index}
+                  className="group p-6 bg-background/50 backdrop-blur-sm rounded-xl border border-border hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/10 hover:-translate-y-1 text-center"
+                  style={{ animationDelay: `${index * 0.1}s` }}
+                >
+                  <div className="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-4 mx-auto group-hover:bg-primary/20 transition-colors">
+                    <item.icon className="h-7 w-7 text-primary" />
+                  </div>
+                  <p className="font-mono font-semibold text-foreground">{item.text}</p>
                 </div>
-                <h3 className="font-heading font-semibold text-xl mb-3">{item.title}</h3>
-                <p className="text-muted-foreground">{item.description}</p>
-              </div>
-            ))}
-          </div>
+              ))}
+            </div>
 
-          <div className="mt-12 p-8 bg-gradient-primary rounded-xl text-center">
-            <p className="text-lg font-medium mb-4">
-              "Technology is best when it brings people together while keeping them safe."
-            </p>
-            <p className="text-sm text-muted-foreground">
-              Committed to creating innovative solutions that protect digital assets and empower users
-            </p>
+            <div className="mt-12 relative">
+              <div className="absolute -left-4 -top-4 text-primary/20">
+                <Quote className="h-12 w-12" />
+              </div>
+              <div className="p-8 bg-gradient-primary rounded-xl border border-primary/20 text-center relative overflow-hidden">
+                <div className="absolute inset-0 bg-primary/5 backdrop-blur-sm" />
+                <p className="text-2xl font-bold mb-3 relative z-10 font-mono italic">
+                  "If it failed, I learned."
+                </p>
+                <p className="text-sm text-muted-foreground relative z-10">
+                  Every challenge is an opportunity to grow and improve
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
