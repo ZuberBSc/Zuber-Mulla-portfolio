@@ -165,7 +165,7 @@ const Hero = () => {
                   <span className="text-muted-foreground">echo $PHILOSOPHY</span>
                 </div>
                 <div className="text-primary pl-4 italic">
-                  "Security first. Innovation always. Excellence forever."
+                  "Build Securely. Learn Continuously. Automate Intelligently."
                 </div>
 
                 <div className="flex items-center gap-2 pt-2">

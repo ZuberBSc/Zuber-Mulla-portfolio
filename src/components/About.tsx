@@ -1,6 +1,8 @@
 import { Shield, Target, Zap, Quote } from "lucide-react";
+import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 
 const About = () => {
+  const { ref, isVisible } = useScrollAnimation();
   const philosophies = [
     { icon: Shield, text: "Build securely" },
     { icon: Target, text: "Learn continuously" },
@@ -9,7 +11,7 @@ const About = () => {
 
   return (
     <section id="about" className="py-24 bg-card">
-      <div className="container mx-auto px-6">
+      <div ref={ref} className={`container mx-auto px-6 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-16 animate-fade-in">
             <h2 className="font-heading text-4xl md:text-5xl font-bold mb-6">About Me</h2>
@@ -43,10 +45,10 @@ const About = () => {
               <div className="p-8 bg-gradient-primary rounded-xl border border-primary/20 text-center relative overflow-hidden">
                 <div className="absolute inset-0 bg-primary/5 backdrop-blur-sm" />
                 <p className="text-2xl font-bold mb-3 relative z-10 font-mono italic">
-                  "Every breach teaches defense, every failure forges resilience."
+                  "The best defense is understanding the offense."
                 </p>
                 <p className="text-sm text-muted-foreground relative z-10">
-                  Growth through adversity, wisdom through experience
+                  Security through knowledge and preparation
                 </p>
               </div>
             </div>

@@ -1,9 +1,11 @@
 import { useState } from "react";
 import { Mail, Linkedin, Github, Send } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
+import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 
 const Contact = () => {
   const { toast } = useToast();
+  const { ref, isVisible } = useScrollAnimation();
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -42,7 +44,7 @@ const Contact = () => {
 
   return (
     <section id="contact" className="py-24 bg-card">
-      <div className="container mx-auto px-6">
+      <div ref={ref} className={`container mx-auto px-6 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="font-heading text-4xl md:text-5xl font-bold mb-6">Get In Touch</h2>
           <div className="w-20 h-1 bg-gradient-accent mx-auto mb-8" />

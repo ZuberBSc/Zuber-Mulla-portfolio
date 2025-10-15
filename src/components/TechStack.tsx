@@ -1,6 +1,8 @@
 import { Code2, Cloud, Shield, Brain, Database, Terminal, Lock, Network } from "lucide-react";
+import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 
 const TechStack = () => {
+  const { ref, isVisible } = useScrollAnimation();
   const categories = [
     {
       title: "Programming",
@@ -69,7 +71,7 @@ const TechStack = () => {
         }} />
       </div>
 
-      <div className="container mx-auto px-6 relative z-10">
+      <div ref={ref} className={`container mx-auto px-6 relative z-10 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="font-heading text-4xl md:text-5xl font-bold mb-6">Tech Stack</h2>
           <div className="w-20 h-1 bg-gradient-accent mx-auto mb-8" />
