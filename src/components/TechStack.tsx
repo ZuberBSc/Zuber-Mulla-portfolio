@@ -7,9 +7,9 @@ const TechStack = () => {
       icon: Code2,
       techs: [
         { name: "Python", icon: "🐍" },
-        { name: "Bash", icon: "💻" },
+        { name: "Java", icon: "☕" },
         { name: "SQL", icon: "🗄️" },
-        { name: "JavaScript", icon: "⚡" },
+        { name: "Bash/Powershell", icon: "💻" },
       ],
     },
     {
@@ -28,8 +28,8 @@ const TechStack = () => {
       techs: [
         { name: "Splunk", icon: "📊" },
         { name: "Wireshark", icon: "🦈" },
-        { name: "Burp Suite", icon: "🔍" },
-        { name: "Nmap", icon: "🎯" },
+        { name: "Metasploit", icon: "🎯" },
+        { name: "Nmap", icon: "🔍" },
       ],
     },
     {
@@ -42,6 +42,21 @@ const TechStack = () => {
         { name: "OpenAI", icon: "🤖" },
       ],
     },
+  ];
+
+  const cyberTerms = [
+    "Firewalls",
+    "Intrusion Detection",
+    "SIEM",
+    "CIA Triad",
+    "Vulnerability Assessment",
+    "Threat Intelligence",
+    "Zero Trust",
+    "Defense in Depth",
+    "Penetration Testing",
+    "Incident Response",
+    "Risk Management",
+    "Encryption",
   ];
 
   return (
@@ -98,12 +113,30 @@ const TechStack = () => {
           ))}
         </div>
 
-        <div className="mt-16 text-center">
-          <div className="inline-flex items-center gap-3 px-6 py-4 bg-card/50 backdrop-blur-sm border border-primary/30 rounded-full">
-            <Terminal className="h-5 w-5 text-primary animate-pulse" />
-            <span className="text-sm font-mono text-muted-foreground">
-              Constantly learning and exploring new technologies
-            </span>
+        <div className="mt-16 space-y-8">
+          <div className="text-center">
+            <h3 className="font-heading text-2xl font-semibold mb-6">Cybersecurity Expertise</h3>
+          </div>
+          
+          <div className="flex flex-wrap justify-center gap-3 max-w-4xl mx-auto">
+            {cyberTerms.map((term, index) => (
+              <div
+                key={index}
+                className="px-4 py-2 bg-card/50 backdrop-blur-sm border border-primary/30 rounded-full hover:border-primary/60 hover:bg-primary/10 transition-all duration-300 cursor-pointer animate-fade-in"
+                style={{ animationDelay: `${index * 0.05}s` }}
+              >
+                <span className="text-sm font-mono text-foreground">{term}</span>
+              </div>
+            ))}
+          </div>
+
+          <div className="text-center mt-8">
+            <div className="inline-flex items-center gap-3 px-6 py-4 bg-card/50 backdrop-blur-sm border border-primary/30 rounded-full">
+              <Terminal className="h-5 w-5 text-primary animate-pulse" />
+              <span className="text-sm font-mono text-muted-foreground">
+                Constantly learning and exploring new technologies
+              </span>
+            </div>
           </div>
         </div>
       </div>

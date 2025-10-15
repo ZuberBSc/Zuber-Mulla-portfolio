@@ -43,10 +43,10 @@ const About = () => {
               <div className="p-8 bg-gradient-primary rounded-xl border border-primary/20 text-center relative overflow-hidden">
                 <div className="absolute inset-0 bg-primary/5 backdrop-blur-sm" />
                 <p className="text-2xl font-bold mb-3 relative z-10 font-mono italic">
-                  "If it failed, I learned."
+                  "Every breach teaches defense, every failure forges resilience."
                 </p>
                 <p className="text-sm text-muted-foreground relative z-10">
-                  Every challenge is an opportunity to grow and improve
+                  Growth through adversity, wisdom through experience
                 </p>
               </div>
             </div>

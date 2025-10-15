@@ -2,12 +2,10 @@ import { Award, Shield, Cloud, Network } from "lucide-react";
 
 const Certifications = () => {
   const certifications = [
-    { name: "Cisco Certified Network Associate", short: "CCNA", icon: Network, issuer: "Cisco", year: "2024" },
-    { name: "Fortinet Network Security Expert", short: "NSE", icon: Shield, issuer: "Fortinet", year: "2024" },
-    { name: "AWS Certified Solutions Architect", short: "SAA", icon: Cloud, issuer: "Amazon Web Services", year: "2023" },
-    { name: "CompTIA Security+", short: "Security+", icon: Award, issuer: "CompTIA", year: "2023" },
-    { name: "Certified Ethical Hacker", short: "CEH", icon: Shield, issuer: "EC-Council", year: "2024" },
-    { name: "AWS Certified Security Specialty", short: "SCS", icon: Cloud, issuer: "Amazon Web Services", year: "2024" },
+    { name: "Introduction to Cybersecurity", short: "Intro to Cybersecurity", icon: Shield, issuer: "Cisco Networking Academy", year: "2024" },
+    { name: "Cyber Threat Management", short: "Threat Management", icon: Shield, issuer: "Cisco Networking Academy", year: "2024" },
+    { name: "Data Analytics Essentials", short: "Data Analytics", icon: Network, issuer: "Cisco Networking Academy", year: "2024" },
+    { name: "CompTIA Security+", short: "Security+", icon: Award, issuer: "CompTIA", year: "In Progress" },
   ];
 
   return (
@@ -21,7 +19,7 @@ const Certifications = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+        <div className="grid md:grid-cols-2 gap-6 max-w-3xl mx-auto">
           {certifications.map((cert, index) => (
             <div
               key={index}

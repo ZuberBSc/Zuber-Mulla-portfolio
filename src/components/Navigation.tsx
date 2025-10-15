@@ -29,7 +29,7 @@ const Navigation = () => {
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2 cursor-pointer" onClick={() => scrollToSection("hero")}>
             <Shield className="h-6 w-6 text-primary" />
-            <span className="font-heading font-bold text-lg">Portfolio</span>
+            <span className="font-heading font-bold text-lg">Zuber Mulla</span>
           </div>
 
           <div className="hidden md:flex items-center gap-8">

@@ -145,7 +145,7 @@ const Hero = () => {
                   <span className="text-muted-foreground">whoami</span>
                 </div>
                 <div className="text-foreground pl-4">
-                  Cybersecurity & Cloud Specialist
+                  Cybersecurity Specialist
                 </div>
                 
                 <div className="flex items-center gap-2 pt-2">
@@ -154,9 +154,10 @@ const Hero = () => {
                 </div>
                 <div className="text-foreground pl-4 space-y-1">
                   <div>→ Penetration Testing & Security Analysis</div>
+                  <div>→ Digital Forensics & Incident Response</div>
+                  <div>→ Network Security & Event Management</div>
+                  <div>→ AI/ML Workflow</div>
                   <div>→ Cloud Infrastructure (AWS, Azure)</div>
-                  <div>→ AI/ML Security Applications</div>
-                  <div>→ DevSecOps & Automation</div>
                 </div>
 
                 <div className="flex items-center gap-2 pt-2">
@@ -164,7 +165,7 @@ const Hero = () => {
                   <span className="text-muted-foreground">echo $PHILOSOPHY</span>
                 </div>
                 <div className="text-primary pl-4 italic">
-                  "Build securely. Learn continuously. Automate intelligently."
+                  "Security first. Innovation always. Excellence forever."
                 </div>
 
                 <div className="flex items-center gap-2 pt-2">
