@@ -7,28 +7,28 @@ const Projects = () => {
   const projects = [
     {
       title: "AI-Powered Fraud Detection System",
-      description: "Developed a machine learning model to detect fraudulent financial transactions using Python and scikit-learn. Designed and trained the model on imbalanced data, applying feature engineering and anomaly detection techniques to improve accuracy. Delivered insights through visual analytics and documentation simulating a real-world fintech use case.",
+      description: "Machine learning model detecting fraudulent financial transactions using scikit-learn. Applied feature engineering and anomaly detection on imbalanced data to achieve high accuracy in real-world fintech scenarios.",
       tech: ["Python", "scikit-learn", "TensorFlow", "Pandas", "Data Analytics", "Machine Learning", "Visualization"],
       github: "#",
       demo: "#",
     },
     {
       title: "Network Security Simulation Lab",
-      description: "Built a virtual lab environment to simulate cyberattacks and test network security defenses. Configured firewalls, IDS/IPS, and monitoring tools to detect suspicious activity and analyze traffic patterns. Gained hands-on experience in vulnerability assessment and threat mitigation practices.",
+      description: "Virtual lab simulating cyberattacks to test network defenses. Configured firewalls, IDS/IPS, and monitoring tools for vulnerability assessment and threat mitigation.",
       tech: ["Wireshark", "VirtualBox", "Cisco Packet Tracer", "IDS/IPS", "Network Security", "Vulnerability Assessment", "SIEM", "Splunk"],
       github: "#",
       demo: "#",
     },
     {
       title: "Hand Hygiene Detection System",
-      description: "The Hand Hygiene Detection System uses deep learning to monitor and evaluate correct handwashing practices based on the World Health Organization's 10-step guideline. A custom convolutional neural network (CNN) is trained on a large-scale image dataset containing thousands of samples representing each step, allowing the model to accurately classify and assess handwashing technique in real time. This project showcases how computer vision can be applied to public health and healthcare safety, combining AI innovation with social impact.",
+      description: "Deep learning system monitoring WHO's 10-step handwashing guideline using custom CNN. Trained on thousands of samples to accurately classify handwashing technique in real-time, combining AI with public health impact.",
       tech: ["Python", "TensorFlow", "CNNs", "OpenCV", "Image Processing", "Deep Learning"],
       github: "#",
       demo: "#",
     },
     {
       title: "Hotel Booking Cancellation Predictor",
-      description: "The Hotel Booking Cancellation Predictor analyses over 119,000 booking records to forecast the likelihood of customer cancellations before check-in. Using a machine learning pipeline with advanced feature engineering, the model uncovers behavioural trends and booking patterns that contribute to cancellations. The insights generated can help hotels minimise losses, optimise resource allocation, and improve retention. This project highlights expertise in data science workflows, feature extraction, and delivering business intelligence from complex datasets.",
+      description: "Analyzes 119,000+ booking records to forecast cancellations using ML pipeline with advanced feature engineering. Delivers actionable insights to minimize losses and optimize hotel resource allocation.",
       tech: ["Python", "Pandas", "scikit-learn", "Feature Engineering", "Data Analytics", "Machine Learning"],
       github: "#",
       demo: "#",
@@ -50,7 +50,7 @@ const Projects = () => {
           {projects.map((project, index) => (
             <Card
               key={index}
-              className="group p-6 bg-card hover:bg-card/80 border-border hover:border-primary/50 transition-all duration-300 hover:shadow-xl hover:shadow-primary/10 animate-fade-in"
+              className={`group p-6 bg-card hover:bg-card/80 border-border hover:border-primary/50 transition-all duration-300 hover:shadow-xl hover:shadow-primary/10 animate-fade-in ${index === 3 ? 'lg:col-start-2' : ''}`}
               style={{ animationDelay: `${index * 0.1}s` }}
             >
               <div className="mb-4">
