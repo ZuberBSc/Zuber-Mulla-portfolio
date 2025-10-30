@@ -1,4 +1,4 @@
-import { Mail, Linkedin, Github } from "lucide-react";
+import { Mail, Linkedin, Github, MapPin } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 
 const Contact = () => {
@@ -59,6 +59,16 @@ const Contact = () => {
                 <p className="font-medium">View my repositories</p>
               </div>
             </a>
+
+            <div className="flex items-center gap-4 p-4 bg-background rounded-lg border border-border">
+              <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
+                <MapPin className="h-6 w-6 text-primary" />
+              </div>
+              <div>
+                <p className="text-sm text-muted-foreground">Location</p>
+                <p className="font-medium">Leeds, United Kingdom</p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
