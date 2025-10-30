@@ -59,7 +59,7 @@ const Contact = () => {
             
             <div className="space-y-6">
               <a
-                href="mailto:contact@example.com"
+                href="mailto:Zubermulla44.zm@gmail.com"
                 className="flex items-center gap-4 p-4 bg-background rounded-lg border border-border hover:border-primary/50 transition-all duration-200 group"
               >
                 <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center group-hover:bg-primary/20 transition-colors">
@@ -67,7 +67,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground">Email</p>
-                  <p className="font-medium">contact@example.com</p>
+                  <p className="font-medium">Zubermulla44.zm@gmail.com</p>
                 </div>
               </a>
 
