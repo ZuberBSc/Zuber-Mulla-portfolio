@@ -1,4 +1,4 @@
-import { ExternalLink, Github } from "lucide-react";
+import { Github } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 
@@ -9,29 +9,25 @@ const Projects = () => {
       title: "AI-Powered Fraud Detection System",
       description: "Machine learning model detecting fraudulent financial transactions using scikit-learn. Applied feature engineering and anomaly detection on imbalanced data to achieve high accuracy in real-world fintech scenarios.",
       tech: ["Python", "scikit-learn", "TensorFlow", "Pandas", "Data Analytics", "Machine Learning", "Visualization"],
-      github: "#",
-      demo: "#",
+      github: "https://github.com/ZuberBSc/AI-Powered-Fraud-Detection-System",
     },
     {
-      title: "Network Security Simulation Lab",
-      description: "Virtual lab simulating cyberattacks to test network defenses. Configured firewalls, IDS/IPS, and monitoring tools for vulnerability assessment and threat mitigation.",
-      tech: ["Wireshark", "VirtualBox", "Cisco Packet Tracer", "IDS/IPS", "Network Security", "Vulnerability Assessment", "SIEM", "Splunk"],
-      github: "#",
-      demo: "#",
+      title: "Vulnerability Assessment & Intrusion",
+      description: "This project demonstrates a comprehensive analysis of software vulnerabilities and access control security. The first stage focuses on identifying and exploiting buffer overflow vulnerabilities using C, Ghidra, and GDB, providing hands-on understanding of memory corruption and secure coding practices.",
+      tech: ["C", "Python", "Ghidra", "GDB", "Rminer", "Vulnerability Assessment", "Access Control", "Role Mining", "Security Analysis"],
+      github: "https://github.com/ZuberBSc/Vulnerability-Assessment-Intrusion",
     },
     {
       title: "Hand Hygiene Detection System",
       description: "Deep learning system monitoring WHO's 10-step handwashing guideline using custom CNN. Trained on thousands of samples to accurately classify handwashing technique in real-time, combining AI with public health impact.",
       tech: ["Python", "TensorFlow", "CNNs", "OpenCV", "Image Processing", "Deep Learning"],
-      github: "#",
-      demo: "#",
+      github: "https://github.com/ZuberBSc/Hand-Hygiene-Detection-System",
     },
     {
       title: "Hotel Booking Cancellation Predictor",
       description: "Analyzes 119,000+ booking records to forecast cancellations using ML pipeline with advanced feature engineering. Delivers actionable insights to minimize losses and optimize hotel resource allocation.",
       tech: ["Python", "Pandas", "scikit-learn", "Feature Engineering", "Data Analytics", "Machine Learning"],
-      github: "#",
-      demo: "#",
+      github: "https://github.com/ZuberBSc/Hotel-Booking-Cancellation-Predictor",
     },
   ];
 
@@ -73,22 +69,15 @@ const Projects = () => {
                 ))}
               </div>
 
-              <div className="flex gap-4">
-                <a
-                  href={project.github}
-                  className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors"
-                >
-                  <Github className="h-4 w-4" />
-                  Code
-                </a>
-                <a
-                  href={project.demo}
-                  className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors"
-                >
-                  <ExternalLink className="h-4 w-4" />
-                  View
-                </a>
-              </div>
+              <a
+                href={project.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors"
+              >
+                <Github className="h-4 w-4" />
+                View
+              </a>
             </Card>
           ))}
         </div>
