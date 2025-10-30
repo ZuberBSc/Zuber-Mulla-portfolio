@@ -11,7 +11,7 @@ const TechStack = () => {
         { name: "Python", icon: "🐍" },
         { name: "Java", icon: "☕" },
         { name: "SQL", icon: "🗄️" },
-        { name: "Shell Scripting", icon: "💻" },
+        { name: "Bash/Powershell", icon: "💻" },
       ],
     },
     {
@@ -104,7 +104,7 @@ const TechStack = () => {
                       <span className="text-2xl group-hover/item:scale-125 transition-transform duration-200">
                         {tech.icon}
                       </span>
-                      <span className="text-sm font-medium font-mono text-foreground group-hover/item:text-primary transition-colors">
+                      <span className={`font-medium font-mono text-foreground group-hover/item:text-primary transition-colors ${tech.name.length > 15 ? 'text-xs' : 'text-sm'}`}>
                         {tech.name}
                       </span>
                     </div>
