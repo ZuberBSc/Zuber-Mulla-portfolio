@@ -65,22 +65,22 @@ const Navigation = () => {
             </button>
 
             <div className="flex items-center gap-4 ml-4 border-l border-border pl-4">
-              <a
-                href="https://github.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-muted-foreground hover:text-primary transition-colors duration-200"
-              >
-                <Github className="h-5 w-5" />
-              </a>
-              <a
-                href="https://linkedin.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-muted-foreground hover:text-primary transition-colors duration-200"
-              >
-                <Linkedin className="h-5 w-5" />
-              </a>
+            <a
+              href="https://github.com/ZuberBSc"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-muted-foreground hover:text-primary transition-colors duration-200"
+            >
+              <Github className="h-5 w-5" />
+            </a>
+            <a
+              href="https://www.linkedin.com/in/zuber-mulla667"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-muted-foreground hover:text-primary transition-colors duration-200"
+            >
+              <Linkedin className="h-5 w-5" />
+            </a>
             </div>
           </div>
         </div>

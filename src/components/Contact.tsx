@@ -72,7 +72,7 @@ const Contact = () => {
               </a>
 
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/zuber-mulla667"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-4 p-4 bg-background rounded-lg border border-border hover:border-primary/50 transition-all duration-200 group"
@@ -87,7 +87,7 @@ const Contact = () => {
               </a>
 
               <a
-                href="https://github.com"
+                href="https://github.com/ZuberBSc"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-4 p-4 bg-background rounded-lg border border-border hover:border-primary/50 transition-all duration-200 group"

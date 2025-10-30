@@ -103,7 +103,7 @@ const Hero = () => {
 
             <div className="flex gap-6 pt-4">
               <a
-                href="https://github.com"
+                href="https://github.com/ZuberBSc"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-muted-foreground hover:text-primary transition-colors duration-200"
@@ -111,7 +111,7 @@ const Hero = () => {
                 <Github className="h-6 w-6" />
               </a>
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/zuber-mulla667"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-muted-foreground hover:text-primary transition-colors duration-200"
