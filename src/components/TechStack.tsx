@@ -11,7 +11,7 @@ const TechStack = () => {
         { name: "Python", icon: "🐍" },
         { name: "Java", icon: "☕" },
         { name: "SQL", icon: "🗄️" },
-        { name: "Bash/Powershell", icon: "💻" },
+        { name: "Shell Scripting", icon: "💻" },
       ],
     },
     {
