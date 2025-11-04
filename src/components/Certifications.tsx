@@ -37,7 +37,7 @@ const Certifications = () => {
                     <cert.icon className="h-7 w-7 text-primary" />
                   </div>
                   <span className={`text-xs font-mono text-primary bg-primary/10 px-2 py-1 rounded transition-opacity duration-300 ${cert.inProgress ? 'opacity-100' : 'opacity-0 group-hover:opacity-100'}`}>
-                    {cert.year}
+                    {cert.inProgress ? 'In Progress' : cert.year}
                   </span>
                 </div>
                 
